@@ -40,7 +40,7 @@
 
       <p><em>レシーバー</em>とは、リモートアペンダーからロギングイベントを受信し、ローカルポリシーに基づいてログに記録するlogbackのコンポーネントです。ソケットベースのアペンダーとレシーバーを組み合わせることで、分散アプリケーションのロギングイベントをネットワーク越しに配信する高度なトポロジーを実現することができます。</p>
 
-      <p>レシーバーは<code><a href="http://logback.qos.ch/xref/ch/qos/logback/classic/net/ReceiverBase.html">ch.qos.logback.classic.net.ReceiverBase</a></code>クラスを継承しています。おかげで<a href="http://logback.qos.ch/xref/ch/qos/logback/core/spi/LifeCycle.html">LifeCycle</a>に参加できるし、レシーバー自体が<a href="http://logback.qos.ch/xref/ch/qos/logback/core/spi/ContextAware.html">ContextAware</a>になります。</p>
+      <p>レシーバーは<code><a href="https://logback.qos.ch/xref/ch/qos/logback/classic/net/ReceiverBase.html">ch.qos.logback.classic.net.ReceiverBase</a></code>クラスを継承しています。おかげで<a href="https://logback.qos.ch/xref/ch/qos/logback/core/spi/LifeCycle.html">LifeCycle</a>に参加できるし、レシーバー自体が<a href="https://logback.qos.ch/xref/ch/qos/logback/core/spi/ContextAware.html">ContextAware</a>になります。</p>
 
       <p>歴史的な経緯により、logback によるネットワーク越しのロギングイベントの配信は<code>SocketAppender</code>と<code>SimpleSocketServer</code>によって実現されてきました。アペンダーはクライアントとして動作します。サーバーアプリケーションへのネットワーク接続を確立し、ロギングイベントを配信するのです。レシーバーコンポーネントと対応するアペンダーを使うことで、より優れた柔軟性を実現することができます。</p>
 
@@ -66,7 +66,7 @@
         <img border="1" src="https://logback.qos.ch/manual/images/chapters/receivers/serverSocketReceiver.png">
       </p>
 
-      <p>logbackの配布物には二つのレシーバーコンポーネントが含まれています。<code><a href="http://logback.qos.ch/xref/ch/qos/logback/classic/net/server/ServerSocketReceiver.html">ServerSocketReceiver</a></code>とそのSSL対応の<a href="http://logback.qos.ch/xref/ch/qos/logback/classic/net/server/SSLServerSocketReceiver.html"><code>SSLServerSocketReceiver</code></a>です。どちらも<code>SocketAppender</code>（あるいは<code>SSLSocketAppender</code>）からの接続を待ち受けるように設計されています。</p>
+      <p>logbackの配布物には二つのレシーバーコンポーネントが含まれています。<code><a href="https://logback.qos.ch/xref/ch/qos/logback/classic/net/server/ServerSocketReceiver.html">ServerSocketReceiver</a></code>とそのSSL対応の<a href="https://logback.qos.ch/xref/ch/qos/logback/classic/net/server/SSLServerSocketReceiver.html"><code>SSLServerSocketReceiver</code></a>です。どちらも<code>SocketAppender</code>（あるいは<code>SSLSocketAppender</code>）からの接続を待ち受けるように設計されています。</p>
 
       <p><code>ServerSocketReceiver</code>の設定可能なプロパティは次のとおりです。</p>
 
@@ -129,13 +129,13 @@
 
       <p>コマンドをプロンプトで<em>logback-examplesディレクトリ</em>に移動して、次のコマンドを実行しましょう。</p>
 
-      <p class="source">java -Dport=6000 <a href="http://logback.qos.ch/xref/chapters/receivers/socket/ReceiverExample.html">chapters.receivers.socket.ReceiverExample</a> \
+      <p class="source">java -Dport=6000 <a href="https://logback.qos.ch/xref/chapters/receivers/socket/ReceiverExample.html">chapters.receivers.socket.ReceiverExample</a> \
         src/main/resources/chapters/receivers/socket/receiver1.xml</p>
 
       <p>クライアントアプリケーションで<code>SocketAppender</code>を設定して、実行中のレシーバーに接続することができます。サンプルのクライアントアプリケーションは、上記のレシーバーに接続する設定ファイルを読み込むだけのものです。クライアントアプリケーションはユーザー入力を待ちます。ユーザー入力はそのままレシーバーに中継されます。クライアントアプリケーションは次のように実行します。</p>
 
       <p class="source">java -Dhost=localhost -Dport=6000 \
-      <a href="http://logback.qos.ch/xref/chapters/receivers/socket/AppenderExample.html">chapters.receivers.socket.AppenderExample </a>\
+      <a href="https://logback.qos.ch/xref/chapters/receivers/socket/AppenderExample.html">chapters.receivers.socket.AppenderExample </a>\
       src/main/java/chapters/receivers/socket/appender1.xml</p>
 
       <h3 class="doAnchor" name="usingSSLServerSocketReceiver">SSLServerSocketReceiverの使い方</h3>
@@ -204,7 +204,7 @@
         <img border="1" src="https://logback.qos.ch/manual/images/chapters/receivers/socketReceiver.png">
       </p>
 
-      <p>logackの配布物にはクライアントとして振る舞うレシーバーコンポーネントが2つ含まれています。<code><a href="http://logback.qos.ch/xref/ch/qos/logback/classic/net/SocketReceiver.html">SocketReceiver</a></code>とそのSSL対応版の<a href="http://logback.qos.ch/xref/ch/qos/logback/classic/net/SSLSocketReceiver.html"><code>SSLSocketReceiver</code></a>です。どちらのレシーバーもリモートアペンダー（<code>ServerSocketAppender</code>あるいは<code>SSLServerSocketAppender</code>）に対して接続を確立するようになっています。</p>
+      <p>logackの配布物にはクライアントとして振る舞うレシーバーコンポーネントが2つ含まれています。<code><a href="https://logback.qos.ch/xref/ch/qos/logback/classic/net/SocketReceiver.html">SocketReceiver</a></code>とそのSSL対応版の<a href="https://logback.qos.ch/xref/ch/qos/logback/classic/net/SSLSocketReceiver.html"><code>SSLSocketReceiver</code></a>です。どちらのレシーバーもリモートアペンダー（<code>ServerSocketAppender</code>あるいは<code>SSLServerSocketAppender</code>）に対して接続を確立するようになっています。</p>
 
       <p><code>SocketReceiver</code>の派生クラスで設定可能なプロパティは次のとおりです。</p>
 
