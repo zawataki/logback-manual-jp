@@ -84,7 +84,7 @@ public interface Encoder&lt;E&gt; extends ContextAware, LifeCycle {
     </p>
 
 
-    <h2 class="doAnchor">LayoutWrappingEncoder</h2>
+    <h2 class="doAnchor" name="LayoutWrappingEncoder">LayoutWrappingEncoder</h2>
 
     <p>logback0.9.19より前は、ほとんどのアペンダーがログの出力形式の面倒をレイアウトにまかせていました。レイアウトインターフェイスを使用するコードが大量に残っているので、レイアウトとエンコーダーを仲介する方法が必要でした。それをするのが<a href="http://logback.qos.ch/xref/ch/qos/logback/core/encoder/LayoutWrappingEncoder.html">LayoutWrappingEncoder</a>です。LayoutWrappingEncoder はエンコーダーインターフェイスを実装しています。そして、ラップしたレイアウトにロギングイベントを文字列に変換する仕事を委譲します。
     </p>

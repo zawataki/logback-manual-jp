@@ -781,7 +781,7 @@ Trust this certificate? [no]:  &lt;Enter "yes"&gt;
 
       <h3>クライアントとサーバー間で暗号スイートを合意できません
 </h3>
-      <p>注： <strong>この問題が生じるのは、明示的に暗号スイートを<a href="#parameters.excludedCipherSuites">除外</a>したり<a href="#parameters.includedCipherSuites">指定</a>している場合だけです</strong> 。
+      <p>注： <strong>この問題が生じるのは、明示的に暗号スイートを<a href="#parameters.excludedCipherSpecs">除外</a>したり<a href="#parameters.includedCipherSpecs">指定</a>している場合だけです</strong> 。
       </p>
 
       <p>クライアントがサーバに接続しようとするとき、次のような例外メッセージがログに現れます。
@@ -800,7 +800,7 @@ Trust this certificate? [no]:  &lt;Enter "yes"&gt;
       <p>クライアントとサーバーそれぞれの暗号スイート一覧について、1つも一致するものが無い場合に発生します。</p>
 
       <h4>ソリューション</h4>
-      <p>サーバーとクライアントの両方で、<a href="#parameters.excludedCipherSuites"><span class="prop">excludedCipherSuites</span></a>と<a href="#parameters.includedCipherSuites"><span class="prop">includedCipherSuites</span></a>に指定した値を確認してください。
+      <p>サーバーとクライアントの両方で、<a href="#parameters.excludedCipherSpecs"><span class="prop">excludedCipherSpecs</span></a>と<a href="#parameters.includedCipherSpecs"><span class="prop">includedCipherSpecs</span></a>に指定した値を確認してください。
 
       </p>
 
