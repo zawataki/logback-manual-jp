@@ -190,7 +190,7 @@
 
       <h4>SSLプロパティ</h4>
 
-      <p>JSSEは設定可能なオプションを大量に公開しています。logbackのSSL対応では公開された設定のほとんどを設定ファイル中で指定できるようになっています。XML形式の設定ファイルでは、SSLの各種設定をssl要素で設定します。ssl要素に対応しているのは<code><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SSLConfiguration.html">SSLConfiguration</a></code>クラスです。
+      <p>JSSEは設定可能なオプションを大量に公開しています。logbackのSSL対応では公開された設定のほとんどを設定ファイル中で指定できるようになっています。XML形式の設定ファイルでは、SSLの各種設定をssl要素で設定します。ssl要素に対応しているのは<code><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SSLConfiguration.html">SSLConfiguration</a></code>クラスです。
       </p>
 
       <p>SSLに対応したコンポーネントを設定するには、デフォルト値では困る時にこれらのプロパティを設定するだけでよいです。なんでもかんでも設定してしまうと、こんがらがってしまって問題を解析するのがとてもむずかしくなってしまいます。
@@ -207,7 +207,7 @@
         </tr>
         <tr>
           <td><span class="prop" container="ssl">keyManagerFactory</span></td>
-          <td><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyManagerFactoryFactoryBean.html">
+          <td><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyManagerFactoryFactoryBean.html">
               <code>KeyManagerFactoryFactoryBean</code></a>
           </td>
           <td><code><a href="http://docs.oracle.com/javase/1.5.0/docs/api/javax/net/ssl/KeyManagerFactory.html">KeyManagerFactory</a></code>の設定を指定します。このプロパティが設定されていない場合は、JVMのデフォルトのファクトリが使われます。<a href="#KeyManagerFactoryFactoryBean">キーマネージャファクトリの設定</a>を参照してください。
@@ -215,7 +215,7 @@
         </tr>
         <tr>
           <td><a name="ssl.keyStore"></a><span class="prop" container="ssl">keyStore</span></td>
-          <td><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyStoreFactoryBean.html">
+          <td><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyStoreFactoryBean.html">
               <code>KeyStoreFactoryBean</code></a>
           </td>
           <td>
@@ -231,7 +231,7 @@
         </tr>
         <tr>
           <td><span class="prop" container="ssl">parameters</span></td>
-          <td><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SSLParametersConfiguration.html">
+          <td><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SSLParametersConfiguration.html">
               <code>SSLParametersConfiguration</code></a></td>
           <td>SSLセッションのネゴシエーションで使用するいろいろなパラメータを指定します。<a href="#SSLParametersConfiguration">SSLパラメータの設定</a>については後述します。
           </td>
@@ -250,7 +250,7 @@
         </tr>
         <tr>
           <td><span class="prop" container="ssl">secureRandom</span></td>
-          <td><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SecureRandomFactoryBean.html">
+          <td><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SecureRandomFactoryBean.html">
               <code>SecureRandomFactoryBean</code></a>
           </td>
           <td><code><a href="http://docs.oracle.com/javase/1.5.0/docs/api/java/security/SecureRandom.html">SecureRandom</a></code>（安全な乱数生成器）の設定を指定します。このプロパティが設定されていない場合は、JVMのデフォルトの乱数生成器が使用されます。<a href="#SecureRandomFactoryBean">安全な乱数生成器の設定</a>については後述します。
@@ -266,7 +266,7 @@
         </tr>
         <tr>
           <td><a name="ssl.trustStore"></a><span class="prop" container="ssl">trustStore</span></td>
-          <td><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyStoreFactoryBean.html">
+          <td><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyStoreFactoryBean.html">
               <code>KeyStoreFactoryBean</code></a>
           </td>
           <td>
@@ -281,7 +281,7 @@
 
       <h4 class="doAnchor"><a name="KeyStoreFactoryBean"></a>キーストアの設定</h4>
 
-      <p><code><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyStoreFactoryBean.html">KeyStoreFactoryBean</a></code>は、X.509証明書を格納した<a href="http://docs.oracle.com/javase/1.5.0/docs/api/java/security/KeyStore.html"><code>KeyStore</code></a>を作成するために必要な設定を提供します。このファクトリーBeanのプロパティは、<a href="#SSLConfiguration">SSLの設定</a>で紹介した<a href="#ssl.keyStore"><span class="prop" container="ssl">keyStore</span></a>および<a href="#ssl.trustStore"><span class="prop" container="ssl">trustStore</span></a>として使うことができます。
+      <p><code><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyStoreFactoryBean.html">KeyStoreFactoryBean</a></code>は、X.509証明書を格納した<a href="http://docs.oracle.com/javase/1.5.0/docs/api/java/security/KeyStore.html"><code>KeyStore</code></a>を作成するために必要な設定を提供します。このファクトリーBeanのプロパティは、<a href="#SSLConfiguration">SSLの設定</a>で紹介した<a href="#ssl.keyStore"><span class="prop" container="ssl">keyStore</span></a>および<a href="#ssl.trustStore"><span class="prop" container="ssl">trustStore</span></a>として使うことができます。
       </p>
 
       <table class="bodyTable striped">
@@ -316,7 +316,7 @@
 
       <h4><a name="KeyManagerFactoryFactoryBean"></a>キーマネージャファクトリーの設定</h4>
 
-      <p><a href="http://docs.oracle.com/javase/1.5.0/docs/api/javax/net/ssl/KeyManagerFactory.html"><code>KeyManagerFactory</code></a>を作成するために必要な設定は、<code><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyManagerFactoryFactoryBean.html">KeyManagerFactoryFactoryBean</a></code>によって提供されます。普通はキーマネージャーファクトリーの明示的な設定は不要です。ほぼ全ての場合にJVMのデフォルトのファクトリーで十分だからです。
+      <p><a href="http://docs.oracle.com/javase/1.5.0/docs/api/javax/net/ssl/KeyManagerFactory.html"><code>KeyManagerFactory</code></a>を作成するために必要な設定は、<code><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/KeyManagerFactoryFactoryBean.html">KeyManagerFactoryFactoryBean</a></code>によって提供されます。普通はキーマネージャーファクトリーの明示的な設定は不要です。ほぼ全ての場合にJVMのデフォルトのファクトリーで十分だからです。
       </p>
 
       <table class="bodyTable striped">
@@ -341,7 +341,7 @@
 
       <h4 class="doAnchor"><a name="SecureRandomFactoryBean"></a>安全な乱数生成器の設定</h4>
 
-      <p><a href="http://docs.oracle.com/javase/1.5.0/docs/api/java/security/SecureRandom.html"><code>SecureRandom</code></a>生成器を作成するために必要な設定は、<code><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SecureRandomFactoryBean.html">SecureRandomFactoryBean</a></code>によって提供されます。JVMのデフォルトの乱数生成器で十分なことがほとんどなので、普通は明示的に設定する必要がありません。
+      <p><a href="http://docs.oracle.com/javase/1.5.0/docs/api/java/security/SecureRandom.html"><code>SecureRandom</code></a>生成器を作成するために必要な設定は、<code><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SecureRandomFactoryBean.html">SecureRandomFactoryBean</a></code>によって提供されます。JVMのデフォルトの乱数生成器で十分なことがほとんどなので、普通は明示的に設定する必要がありません。
       </p>
 
       <table class="bodyTable striped">
@@ -366,7 +366,7 @@
 
       <h4><a name="SSLParametersConfiguration"></a> SSLパラメータの設定</h4>
 
-      <p><code><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SSLParametersConfiguration.html">SSLParametersConfiguration</a></code>を使って、SSLプロトコル、暗号スイート、およびクライアント認証オプションをカスタマイズすることができます。
+      <p><code><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/SSLParametersConfiguration.html">SSLParametersConfiguration</a></code>を使って、SSLプロトコル、暗号スイート、およびクライアント認証オプションをカスタマイズすることができます。
       </p>
 
       <table class="bodyTable striped">
@@ -452,7 +452,7 @@
 
       <h4><a name="TrustManagerFactoryFactoryBean"></a>トラストマネージャファクトリーの設定</h4>
 
-      <p><a href="http://docs.oracle.com/javase/1.5.0/docs/api/javax/net/ssl/TrustManagerFactory.html"><code>TrustManagerFactory</code></a>を作成するために必要な設定は、<code><a href="http://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/TrustManagerFactoryFactoryBean.html">TrustManagerFactoryFactoryBean</a></code>が提供します。JVMのデフォルトのファクトリーで十分なことがほとんどなので、普通は明示的に設定する必要がありません。
+      <p><a href="http://docs.oracle.com/javase/1.5.0/docs/api/javax/net/ssl/TrustManagerFactory.html"><code>TrustManagerFactory</code></a>を作成するために必要な設定は、<code><a href="https://logback.qos.ch/xref/ch/qos/logback/core/net/ssl/TrustManagerFactoryFactoryBean.html">TrustManagerFactoryFactoryBean</a></code>が提供します。JVMのデフォルトのファクトリーで十分なことがほとんどなので、普通は明示的に設定する必要がありません。
 
       </p>
 
@@ -781,7 +781,7 @@ Trust this certificate? [no]:  &lt;Enter "yes"&gt;
 
       <h3>クライアントとサーバー間で暗号スイートを合意できません
 </h3>
-      <p>注： <strong>この問題が生じるのは、明示的に暗号スイートを<a href="#parameters.excludedCipherSuites">除外</a>したり<a href="#parameters.includedCipherSuites">指定</a>している場合だけです</strong> 。
+      <p>注： <strong>この問題が生じるのは、明示的に暗号スイートを<a href="#parameters.excludedCipherSpecs">除外</a>したり<a href="#parameters.includedCipherSpecs">指定</a>している場合だけです</strong> 。
       </p>
 
       <p>クライアントがサーバに接続しようとするとき、次のような例外メッセージがログに現れます。
@@ -800,7 +800,7 @@ Trust this certificate? [no]:  &lt;Enter "yes"&gt;
       <p>クライアントとサーバーそれぞれの暗号スイート一覧について、1つも一致するものが無い場合に発生します。</p>
 
       <h4>ソリューション</h4>
-      <p>サーバーとクライアントの両方で、<a href="#parameters.excludedCipherSuites"><span class="prop">excludedCipherSuites</span></a>と<a href="#parameters.includedCipherSuites"><span class="prop">includedCipherSuites</span></a>に指定した値を確認してください。
+      <p>サーバーとクライアントの両方で、<a href="#parameters.excludedCipherSpecs"><span class="prop">excludedCipherSpecs</span></a>と<a href="#parameters.includedCipherSpecs"><span class="prop">includedCipherSpecs</span></a>に指定した値を確認してください。
 
       </p>
 
