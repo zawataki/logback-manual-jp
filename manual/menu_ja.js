@@ -1,9 +1,10 @@
-document.write('<p class="menu_header">目次</p>');
+document.write('<p class="menu"><a href="index_ja.html">現行版の目次（リンク先は英語）</a></p>');
+document.write('<p class="menu_header">日本語訳（旧版）</p>');
 document.write('<p class="menu"><a href="introduction_ja.html"><b>第1章 はじめに</b></a></p>');
 document.write('<p class="menu"><a href="architecture_ja.html"><b>第2章 アーキテクチャ</b></a></p>');
 document.write('<p class="menu"><a href="configuration_ja.html"><b>第3章 設定</b></a></p>');
 document.write('<p class="menu"><a href="appenders_ja.html"><b>第4章 アペンダー</b></a></p>');
-document.write('<p class="menu"><a href="encoders_ja.html"><b>第5章 エンコーダー</b></a></p></p>');
+document.write('<p class="menu"><a href="encoders_ja.html"><b>第5章 エンコーダー</b></a></p>');
 document.write('<p class="menu"><a href="layouts_ja.html"><b>第6章 レイアウト</b></a></p>');
 document.write('<p class="menu"><a href="filters_ja.html"><b>第7章 フィルター</b></a></p>');
 document.write('<p class="menu"><a href="mdc_ja.html"><b>第8章 診断コンテキスト（MDC）</b></a></p>');
