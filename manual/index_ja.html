@@ -1,4 +1,4 @@
-﻿<html dir="ltr" xmlns="http://www.w3.org/1999/xhtml">
+﻿<html lang="ja" dir="ltr" xmlns="http://www.w3.org/1999/xhtml">
 
 <head>
   <meta http-equiv="content-type" content="text/html; charset=UTF-8">
@@ -28,53 +28,73 @@
     <h2>logback マニュアル</h2>
 
 
-    <p>このマニュアルでは、logbackフレームワークの最新バージョンについて説明しています。百五十ページを超える説明、および、数十もの具体例によって、logback
-      のフィーチャの基本的な使い方と応用的な使い方を説明します。大きく次のような内容が含まれています。</p>
+    <p>初めて使う方は、セットアップを済ませてから「最初のログ出力」に進んでください。
+      設定を見直す場合は、たとえばログファイルを日ごとに分けるなら「ログファイルの世代管理」、
+      リクエストごとに識別子を付けるなら「診断コンテキスト（MDC）」を参照してください。</p>
 
+    <h3>現行版の目次（リンク先は英語）</h3>
+    <p><a href="https://logback.qos.ch/manual/index.html">公式マニュアル</a>の各項目を目的別にまとめました。
+      <a href="#japanese">従来の日本語訳</a>も引き続き読めます。</p>
+    <dl>
+      <dt><b>導入と基本概念</b></dt>
+      <dd>
+        <a href="https://logback.qos.ch/setup.html">セットアップ</a>、
+        <a href="https://logback.qos.ch/dependencies.html">依存ライブラリ</a>、
+        <a href="https://logback.qos.ch/manual/introduction.html">最初のログ出力</a>、
+        <a href="https://logback.qos.ch/manual/architecture.html">ロガーの階層とログレベル</a>、
+        <a href="https://logback.qos.ch/reasonsToSwitch.html">log4jから切り替える理由</a>
+      </dd>
+      <dt><b>設定ファイルの書き方</b></dt>
+      <dd>
+        <a href="https://logback.qos.ch/manual/configuration.html">自動設定の仕組み</a>、
+        <a href="https://logback.qos.ch/manual/configuration-xml.html">XMLでの出力先とロガーの設定</a>、
+        <a href="https://logback.qos.ch/manual/configuration-variables.html">変数とプロパティ</a>、
+        <a href="https://logback.qos.ch/manual/configuration-conditional.html">条件分岐と外部ファイルの読み込み</a>
+      </dd>
+      <dt><b>ログの出力先</b></dt>
+      <dd>
+        <a href="https://logback.qos.ch/manual/appenders.html">アペンダーの選び方</a>、
+        <a href="https://logback.qos.ch/manual/appenders-console-file.html">コンソールとファイル</a>、
+        <a href="https://logback.qos.ch/manual/appenders-rolling.html">ログファイルの世代管理</a>、
+        <a href="https://logback.qos.ch/manual/appenders-network.html">ネットワークとメール</a>、
+        <a href="https://logback.qos.ch/manual/appenders-async-sift.html">非同期出力と出力先の振り分け</a>、
+        <a href="https://logback.qos.ch/manual/appenders-extending.html">独自アペンダーの実装</a>、
+        <a href="https://logback.qos.ch/manual/appenders-access.html">アクセスログ用アペンダー</a>
+      </dd>
+      <dt><b>出力形式と通信</b></dt>
+      <dd>
+        <a href="https://logback.qos.ch/manual/encoders.html">エンコーダー</a>、
+        <a href="https://logback.qos.ch/manual/layouts.html">レイアウトとPatternLayout</a>、
+        <a href="https://logback.qos.ch/manual/usingSSL.html">SSLの設定</a>
+      </dd>
+      <dt><b>ログの選別とコンテキスト</b></dt>
+      <dd>
+        <a href="https://logback.qos.ch/manual/filters.html">フィルターとTurboFilter</a>、
+        <a href="https://logback.qos.ch/manual/mdc.html">診断コンテキスト（MDC）</a>
+      </dd>
+      <dt><b>拡張と移行</b></dt>
+      <dd>
+        <a href="https://logback.qos.ch/manual/onJoran.html">Joranの処理モデル</a>、
+        <a href="https://logback.qos.ch/manual/onJoran.html#implicit">暗黙のプロパティ</a>、
+        <a href="https://logback.qos.ch/manual/migrationFromLog4j.html">log4j 1.xの独自コンポーネントの移行</a>、
+        <a href="https://github.com/virtualdogbert/logback-groovy-config">Groovyによる設定（外部プロジェクト）</a>
+      </dd>
+      <dt><b>トラブル対応と参考資料</b></dt>
+      <dd>
+        <a href="https://logback.qos.ch/codes.html">ステータスメッセージと対処法</a>、
+        <a href="https://logback.qos.ch/faq.html">よくある質問</a>、
+        <a href="https://logback.qos.ch/recipes/index.html">設定例</a>、
+        <a href="https://logback.qos.ch/access.html">Jetty・Tomcatのアクセスログ</a>、
+        <a href="https://logback.qos.ch/performance.html">性能に関する注意点</a>、
+        <a href="https://logback.qos.ch/news.html">リリース情報</a>、
+        <a href="https://logback.qos.ch/apidocs/index.html">APIリファレンス</a>、
+        <a href="https://logback.qos.ch/xref/index.html">ソースコード</a>
+      </dd>
+    </dl>
 
     <div>
-      <ul>
-        <li>
-          <p>logbackの全体的なアーキテクチャ</p>
-        </li>
-        <li>
-          <p>最高のプラクティスとアンチパターンについての議論</p>
-        </li>
-        <li>
-          <p>XML形式のlogback設定</p>
-        </li>
-        <li>
-          <p>アペンダー</p>
-        </li>
-        <li>
-          <p>エンコーダー</p>
-        </li>
-        <li>
-          <p>レイアウト</p>
-        </li>
-        <li>
-          <p>フィルター</p>
-        </li>
-        <li>
-          <p>診断コンテキスト（MDC）</p>
-        </li>
-        <li>
-          <p>logbackの設定システム Joran の解説</p>
-        </li>
-      </ul>
-    </div>
-
-
-    <p>このマニュアルは、logback の API をかなり詳細に説明したもので、フィーチャや設計の理論的な根拠も含まれます。執筆したのは
-      logback プロジェクトの主要な貢献者である CekiGülcü と Sébastien Pennec です。
-      このマニュアルの対象者としては、Javaによる開発の経験はあるけど logback を使ったことがない人から、logback
-      について経験豊富な人までを想定しています。入門資料と多くの具体例を手がかりにすれば、例え未経験であってもすぐに慣れることができるはずです。
-    </p>
-
-
-
-    <div>
-      <p>ここまでで特に疑問に思うことがなければ、早速ここから読み進めてください。</p>
+      <h3 id="japanese">従来の日本語訳（全15章）</h3>
+      <p>原著者は Ceki Gülcü と Sébastien Pennec です。旧版に基づくため、章構成や設定例が現行版と異なる場合があります。</p>
 
       <ul>
         <li>
@@ -111,7 +131,7 @@
 
         <li>
           <p>
-            <a href="filters_ja.html"><b>第7章：フィルタ</b></a>
+            <a href="filters_ja.html"><b>第7章：フィルター</b></a>
           </p>
         </li>
 
